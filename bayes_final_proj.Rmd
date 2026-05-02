@@ -277,7 +277,8 @@ ggplot(plot_df, aes(x = mu, fill = Group, color = Group)) +
   annotate("text", x = 32, y = 0.03, label = "Uniform Prior", color = "red") +
   labs(
     title = "MCMC Posterior Overlays: The 'Big Three'",
-    subtitle = "Comparison of Mean Hourly Wage (μ) for Ages 22-35",
+    subtitle = "Comparison of Mean Hourly Wage ($
+    mu$) for Ages 22-35",
     x = "Hourly Wage ($)", y = "Probability Density"
   ) +
   theme_minimal()
